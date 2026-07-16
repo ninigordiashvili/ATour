@@ -35,8 +35,8 @@ export async function generateMetadata({
     ka: "კორპორატიული მოგზაურობა და ღონისძიებების გადაწყვეტილებები.",
   };
 
-  // Default to 'ka' if locale is undefined or not in our list
-  const currentLocale = locale && locale in descriptions ? locale : "ka";
+  // Default to 'en' if locale is undefined or not in our list
+  const currentLocale = locale && locale in descriptions ? locale : "en";
 
   const title = titles[currentLocale as keyof typeof titles];
   const description = descriptions[currentLocale as keyof typeof descriptions];
