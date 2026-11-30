@@ -105,3 +105,13 @@ export function getAllBlogSlugs(): string[] {
     .filter((f) => f.endsWith(".json"))
     .map((f) => f.replace(".json", ""));
 }
+
+export function getDocumentsContent(locale: string) {
+  const data = readJSON<Record<string, unknown>>("content/documents.json");
+  const localized = localize(data, locale);
+  localized.items = localizeArray(
+    (data.items as Record<string, unknown>[]) ?? [],
+    locale,
+  );
+  return localized;
+}
