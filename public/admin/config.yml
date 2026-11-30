@@ -198,3 +198,32 @@ collections:
           - { label: "Subtitle (KA)", name: "subtitle_ka", widget: "string" }
           - { label: "Description (EN)", name: "description_en", widget: "text" }
           - { label: "Description (KA)", name: "description_ka", widget: "text" }
+
+  - name: "documents"
+    label: "Documents Page"
+    files:
+      - name: "documents"
+        label: "Documents"
+        file: "content/documents.json"
+        fields:
+          - { label: "Title (EN)", name: "title_en", widget: "string" }
+          - { label: "Title (KA)", name: "title_ka", widget: "string" }
+          - { label: "Description (EN)", name: "description_en", widget: "text" }
+          - { label: "Description (KA)", name: "description_ka", widget: "text" }
+          - { label: "Placeholder Text (EN)", name: "empty_en", widget: "string" }
+          - { label: "Placeholder Text (KA)", name: "empty_ka", widget: "string" }
+          - { label: "Download Button (EN)", name: "download_en", widget: "string" }
+          - { label: "Download Button (KA)", name: "download_ka", widget: "string" }
+          - label: "Documents"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Title (EN)", name: "title_en", widget: "string" }
+              - { label: "Title (KA)", name: "title_ka", widget: "string" }
+              - { label: "Description (EN)", name: "description_en", widget: "string", required: false }
+              - { label: "Description (KA)", name: "description_ka", widget: "string", required: false }
+              - label: "File"
+                name: "file"
+                widget: "file"
+                media_folder: "public/documents"
+                public_folder: "/documents"
