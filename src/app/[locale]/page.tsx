@@ -9,13 +9,15 @@ import {
   getServicesContent,
   getPartnersContent,
   getInsightsContent,
-  getTestimonialsContent,
+  // getTestimonialsContent,
   getSettingsContent,
 } from "@/src/lib/content";
 
 const Partners = dynamic(() => import("@/src/components/Partners"));
 const Services = dynamic(() => import("@/src/components/Services"));
-const Testimonials = dynamic(() => import("@/src/components/Testimonials"));
+// Testimonials section hidden until real client reviews are ready.
+// To restore: uncomment this line, the testimonialsContent line, and the <Testimonials /> render below.
+// const Testimonials = dynamic(() => import("@/src/components/Testimonials"));
 
 export default async function Page({
   params,
@@ -28,7 +30,7 @@ export default async function Page({
   const servicesContent = getServicesContent(locale);
   const partnersContent = getPartnersContent(locale);
   const insightsContent = getInsightsContent(locale);
-  const testimonialsContent = getTestimonialsContent(locale);
+  // const testimonialsContent = getTestimonialsContent(locale);
   const settingsContent = getSettingsContent(locale);
 
   return (
@@ -38,7 +40,7 @@ export default async function Page({
       <Services content={servicesContent} />
       <Partners content={partnersContent} />
       <Insights content={insightsContent} />
-      <Testimonials content={testimonialsContent} />
+      {/* <Testimonials content={testimonialsContent} /> */}
       <Contact />
     </>
   );
