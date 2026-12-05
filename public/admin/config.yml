@@ -214,6 +214,9 @@ collections:
           - { label: "Placeholder Text (KA)", name: "empty_ka", widget: "string" }
           - { label: "Download Button (EN)", name: "download_en", widget: "string" }
           - { label: "Download Button (KA)", name: "download_ka", widget: "string" }
+          - { label: "Download All Button (EN)", name: "download_all_en", widget: "string" }
+          - { label: "Download All Button (KA)", name: "download_all_ka", widget: "string" }
+          - { label: "Download All ZIP path", name: "download_all_file", widget: "string", hint: "Path to the ZIP of all documents, e.g. /documents/ATOUR-Documents.zip. Rebuild the ZIP when files change." }
           - label: "Documents"
             name: "items"
             widget: "list"
@@ -227,3 +230,11 @@ collections:
                 widget: "file"
                 media_folder: "public/documents"
                 public_folder: "/documents"
+              - label: "Thumbnail"
+                name: "thumbnail"
+                widget: "image"
+                required: false
+                media_folder: "public/documents/thumbs"
+                public_folder: "/documents/thumbs"
+              - { label: "Pages", name: "pages", widget: "number", value_type: "int", required: false }
+              - { label: "File size", name: "size", widget: "string", required: false, hint: "e.g. 2.1 MB" }

@@ -7,5 +7,79 @@
   "empty_ka": "დოკუმენტები მალე გახდება ხელმისაწვდომი.",
   "download_en": "Download",
   "download_ka": "ჩამოტვირთვა",
-  "items": []
+  "download_all_en": "Download all",
+  "download_all_ka": "ყველას ჩამოტვირთვა",
+  "download_all_file": "/documents/ATOUR-Documents.zip",
+  "items": [
+    {
+      "title_en": "ATOUR Adventure 4x4",
+      "title_ka": "ATOUR სათავგადასავლო 4x4",
+      "description_en": "",
+      "description_ka": "",
+      "file": "/documents/ATOUR Adventure 4x4.pdf",
+      "thumbnail": "/documents/thumbs/atour-adventure-4x4.webp",
+      "pages": 3,
+      "size": "1.3 MB"
+    },
+    {
+      "title_en": "ATOUR Classic Georgia",
+      "title_ka": "ATOUR კლასიკური საქართველო",
+      "description_en": "",
+      "description_ka": "",
+      "file": "/documents/ATOUR Classic Georgia.pdf",
+      "thumbnail": "/documents/thumbs/atour-classic-georgia.webp",
+      "pages": 3,
+      "size": "2.1 MB"
+    },
+    {
+      "title_en": "ATOUR Company Profile",
+      "title_ka": "ATOUR კომპანიის პროფილი",
+      "description_en": "",
+      "description_ka": "",
+      "file": "/documents/ATOUR Company Profile.pdf",
+      "thumbnail": "/documents/thumbs/atour-company-profile.webp",
+      "pages": 11,
+      "size": "5.5 MB"
+    },
+    {
+      "title_en": "ATOUR MICE and Incentive Travel",
+      "title_ka": "ATOUR MICE და სტიმულირების მოგზაურობა",
+      "description_en": "",
+      "description_ka": "",
+      "file": "/documents/ATOUR MICE and Incentive Travel.pdf",
+      "thumbnail": "/documents/thumbs/atour-mice-incentive-travel.webp",
+      "pages": 3,
+      "size": "2.8 MB"
+    },
+    {
+      "title_en": "ATOUR Premium Georgia",
+      "title_ka": "ATOUR პრემიუმ საქართველო",
+      "description_en": "",
+      "description_ka": "",
+      "file": "/documents/ATOUR Premium Georgia.pdf",
+      "thumbnail": "/documents/thumbs/atour-premium-georgia.webp",
+      "pages": 3,
+      "size": "2.4 MB"
+    },
+    {
+      "title_en": "ATOUR Western Georgia and Svaneti",
+      "title_ka": "ATOUR დასავლეთი საქართველო და სვანეთი",
+      "description_en": "",
+      "description_ka": "",
+      "file": "/documents/ATOUR Western Georgia and Svaneti.pdf",
+      "thumbnail": "/documents/thumbs/atour-western-georgia-svaneti.webp",
+      "pages": 4,
+      "size": "3.2 MB"
+    },
+    {
+      "title_en": "ATOUR Wine and Gastronomy",
+      "title_ka": "ATOUR ღვინო და გასტრონომია",
+      "description_en": "",
+      "description_ka": "",
+      "file": "/documents/ATOUR Wine and Gastronomy.pdf",
+      "thumbnail": "/documents/thumbs/atour-wine-gastronomy.webp",
+      "pages": 3,
+      "size": "3.3 MB"
+    }
+  ]
 }
