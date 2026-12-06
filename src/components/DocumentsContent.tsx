@@ -162,9 +162,9 @@ const HeaderActions = styled.div`
 
 const ButtonWrapper = styled.div`
   max-width: 133px;
-  margin-top: 48px;
+  margin-bottom: 24px;
   @media (max-width: 1080px) {
-    margin-top: 32px;
+    margin-bottom: 16px;
     max-width: 127px;
   }
 `;
@@ -196,6 +196,9 @@ const DocumentsContent = ({ content }: DocumentsContentProps) => {
   return (
     <Wrapper>
       <Container>
+        <ButtonWrapper>
+          <Button variant="back" onClick={() => router.push("/")} />
+        </ButtonWrapper>
         <Header>
           <DesktopContainer>
             <Typography
@@ -310,9 +313,6 @@ const DocumentsContent = ({ content }: DocumentsContentProps) => {
           </EmptyState>
         )}
 
-        <ButtonWrapper>
-          <Button variant="back" onClick={() => router.push("/")} />
-        </ButtonWrapper>
       </Container>
     </Wrapper>
   );
